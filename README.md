@@ -26,11 +26,11 @@ This is a public beta: free to download and use. The source code is not publishe
 
 Ad blockers for Android that don't need root work in one of three ways. Each has a weak spot:
 
-| Kind | Examples | Weak spot |
-|---|---|---|
-| **DNS blockers** (look at site names only) | Blokada, DNS66, personalDNSfilter, RethinkDNS | Light and fast. But a blocked site is just a silent "no". You rarely learn *why* something was blocked, or that a link was a fake copy of your bank |
-| **Full firewalls** (send all your traffic through the phone's VPN) | NetGuard, RethinkDNS firewall mode | Powerful, but every byte goes through the app. That costs battery, and NetGuard's own FAQ says it can hang some phones |
-| **Traffic openers** (read encrypted web traffic) | AdGuard | Remove more ads, but they need a certificate and ask you to trust them with your encrypted traffic |
+| Kind | Weak spot |
+|---|---|
+| **DNS blockers** (look at site names only) | Light and fast. But a blocked site is just a silent "no". You rarely learn *why* something was blocked, or that a link was a fake copy of your bank |
+| **Full firewalls** (send all your traffic through the phone's VPN) | Powerful, but every byte goes through the app. That costs battery, and on some phones it can make the connection hang |
+| **Traffic openers** (read encrypted web traffic) | Remove more ads, but they need a certificate and ask you to trust them with your encrypted traffic |
 
 ADSBLCK stays in the light first group, so it handles only site-name lookups and costs almost no battery. It adds what that group usually lacks:
 
@@ -54,14 +54,14 @@ ADSBLCK has **one check at the door and a second check at every way out**:
 
 **What it is not:** the trap doesn't find *new* dangerous sites by itself. That's the job of the lists and the address check. The trap makes sure that once something is marked dangerous, *no path* lets it through. It also can't see apps that skip ADSBLCK entirely (see Known limits).
 
-**Is it unique?** We searched and haven't found another phone ad blocker that does this. DNS services such as Cloudflare offer test addresses that *you* can look up to check filtering. As far as we know, none tests every way out automatically with a random decoy at each start. If you know one that does, please open an issue and we'll correct this.
+**Is it unique?** We searched and haven't found another phone ad blocker that does this. Some DNS services offer test addresses that *you* can look up to check filtering. As far as we know, none tests every way out automatically with a random decoy at each start. If you know one that does, please open an issue and we'll correct this.
 
 ## What the Android app does
 
 - **Blocks ads and trackers** in all apps, using open-source blocklists you choose: built-in (works offline), Light or Strong. The lists update weekly.
 - **Dangerous sites:** phishing, scam and malware lists, plus the on-phone fake-address check. You get a notification with the reason, or a red warning page in browsers with **Go to the real site** (the real address comes from ADSBLCK's own list, never from the suspicious site).
 - **Decoy trap** with a self-test at every start and a **Test the trap** button.
-- **Encrypted DNS (DoH)** to AdGuard (unfiltered), Cloudflare or Google. It switches to plain DNS by itself if a network blocks encryption.
+- **Encrypted DNS (DoH)** to your choice of three well-known DNS services. It switches to plain DNS by itself if a network blocks encryption.
 - **Stays fast when a DNS server is slow:** answers are cached, and a backup server from another company is asked if the main one doesn't answer within 0.3 seconds.
 - **Per-app control:** see which app tried to load the most trackers. Block an app's internet on Wi-Fi, mobile data or both. Hold new apps until you allow them. Skip apps that misbehave.
 - **Your own rules:** always allow or always block a site, including its sub-sites.
