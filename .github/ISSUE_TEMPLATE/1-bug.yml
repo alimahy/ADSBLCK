@@ -1,0 +1,39 @@
+name: Something isn't working
+description: A crash, a freeze, no internet, a button that does nothing…
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing ADSBLCK! **Please don't paste `adb logcat`.** It can contain the sites you visited.
+        The in-app report is safe: it never contains site names.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Which part?
+      options: [Android app, Chrome extension]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "Android: Help › About. Chrome: chrome://extensions"
+      placeholder: 0.9.0-beta
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version, or browser
+      placeholder: Pixel 8, Android 16 / Chrome 131 on Windows
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what happened instead.
+    validations: { required: true }
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report (Android)
+      description: In the app, open Settings › Problem reports › Share report, and paste it here.
+      render: text

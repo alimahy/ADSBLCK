@@ -8,6 +8,12 @@ This is a public beta: free to download and use. The source code is not publishe
 | Android app | [ADSBLCK-0.9.0-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.0-beta/ADSBLCK-0.9.0-beta.apk) | Beta, Android 8.0 and newer |
 | Chrome extension | [ADSBLCK-extension-0.1.0-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.0-beta/ADSBLCK-extension-0.1.0-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
 
+<p>
+  <img src="docs/screenshots/1-home.png" width="240" alt="Home: protection on, ads and trackers blocked">
+  <img src="docs/screenshots/2-warning.png" width="240" alt="Red warning page for a fake PayPal address, with a button to the real PayPal">
+  <img src="docs/screenshots/4-protect.png" width="240" alt="Protection: choose Built-in, Light or Strong blocklists">
+</p>
+
 ---
 
 ## Why ADSBLCK exists: the gap in today's blockers
@@ -26,7 +32,7 @@ ADSBLCK stays in the light first group, so it handles only site-name lookups and
 - **It spots fake addresses itself, not only known ones from lists.** Fake brand prefixes (`paypal.com.secure-login.xyz`), a brand name plus a bait word (`paypal-account-verify.com`), swapped look-alike characters (`paypa1-login.com`, `rn` for `m`) and letters from other alphabets are caught by an address check on the phone, even before any list knows the site.
 - **It knows which app asked.** It shows which app asked for each blocked site, and the firewall works per app on Wi-Fi or mobile data. It does this inside the DNS path, so it costs no extra battery.
 - **The decoy trap** (below): ADSBLCK checks its own protection.
-- **It is private by design.** Lookups are encrypted (DoH). Diagnostics never record site names. Nothing about your browsing is sent to us.
+- **It is private by design.** Lookups are encrypted (DoH). Problem reports never record site names. Nothing about your browsing is sent to us.
 
 ## The decoy trap
 
@@ -35,7 +41,7 @@ Most blockers check a site once, at the door. If a bug, a cached answer or a sec
 ADSBLCK has **one check at the door and a second check at every way out**:
 
 1. **The last line.** Every exit from the phone asks the trap before anything leaves: the DNS server, the encrypted DNS route, the browser filter and even answers saved in the cache. A site already known to be dangerous is stopped on the spot. If the trap ever fires, something got past the first check, so you are warned right away.
-2. **A decoy proves the trap works.** Each time protection starts, ADSBLCK makes a new random decoy name (like `trap-3f9c1a2b7d4e.invalid`) and pushes it through the exit on purpose. The decoy must be stopped *without opening any network connection*. If it isn't, Diagnostics reports *"Trap self-test FAILED"*. You can also run this yourself with **Test the trap**.
+2. **A decoy proves the trap works.** Each time protection starts, ADSBLCK makes a new random decoy name (like `trap-3f9c1a2b7d4e.invalid`) and pushes it through the exit on purpose. The decoy must be stopped *without opening any network connection*. If it isn't, Problem reports show *"Trap self-test FAILED"*. You can also run this yourself with **Test the trap**.
 3. **Answers saved earlier can't slip out.** If a site is marked dangerous after its address was already saved in the cache, the old answer is still stopped.
 
 **Why this is powerful:** protection that tests itself. Every time ADSBLCK starts, the decoy *proves* the dangerous-site block holds on every way out. You don't have to hope it does. A gap between the first check and an exit, the kind of bug that would otherwise go unseen, gets found and reported. The decoy name is random and changes every run, so nothing outside the phone can know it in advance.
@@ -43,6 +49,8 @@ ADSBLCK has **one check at the door and a second check at every way out**:
 **What it is not:** the trap doesn't find *new* dangerous sites by itself. That's the job of the lists and the address check. The trap makes sure that once something is marked dangerous, *no path* lets it through. It also can't see apps that skip ADSBLCK entirely (see Known limits).
 
 **Is it unique?** We searched and haven't found another phone ad blocker that does this. DNS services such as Cloudflare offer test addresses that *you* can look up to check filtering. As far as we know, none tests every way out automatically with a random decoy at each start. If you know one that does, please open an issue and we'll correct this.
+
+<p><img src="docs/screenshots/3-notification.png" width="480" alt="Notification: Blocked: Fake PayPal address, with Why? and Allow"></p>
 
 ## What the Android app does
 
@@ -55,7 +63,7 @@ ADSBLCK has **one check at the door and a second check at every way out**:
 - **Your own rules:** always allow or always block a site, including its sub-sites.
 - **Browser filtering** (test feature, off by default): removes ads served from the page's own address, in browsers only. It needs a certificate that ADSBLCK makes on your phone. Banking and other apps are never touched.
 - **Keeps itself running:** starts again after a restart if it was on. It repairs the tunnel if it stops, and turns itself off cleanly (with a notice) rather than leave you without internet.
-- **Quick Settings tile, home screen widget, and Diagnostics** that never record which sites you visit.
+- **Quick Settings tile, home screen widget, and Problem reports** that never record which sites you visit.
 
 **No root needed.** ADSBLCK uses Android's VPN feature only to see site-name lookups on your phone. Your traffic doesn't go to a remote server, and your location and speed don't change.
 
@@ -99,13 +107,29 @@ The extension isn't in the Chrome Web Store yet, so it doesn't update by itself.
 
 ## Privacy
 
-See [PRIVACY.md](PRIVACY.md). In short: everything runs on your device, nothing about your browsing is sent to us, and Diagnostics record error types and counts, never site names.
+See [PRIVACY.md](PRIVACY.md). In short: everything runs on your device, nothing about your browsing is sent to us, and Problem reports record error types and counts, never site names.
+
+## Help and common questions
+
+**A site or app stopped working.** Open **Activity**, find a line from that moment and tap **Allow**. You can also add the site under **Protect › Your sites**, or skip the whole app under **Protect › Apps**.
+
+**It says "Ads aren't being blocked".** Android's Private DNS is sending lookups around ADSBLCK. Open Android **Settings › Private DNS** and choose **Automatic** or **Off**.
+
+**I still see ads in YouTube or Instagram.** Those apps serve ads from the same servers as the videos, so no DNS blocker can remove them. In Chrome, use the extension.
+
+**My other VPN turned ADSBLCK off.** Android allows one VPN at a time. Turn ADSBLCK back on when you are done.
+
+**Does it drain the battery?** Barely. It handles only site-name lookups, not your downloads, and it remembers answers.
+
+**How do I update?** Download the new APK from Releases and open it. It installs over the old one and keeps your settings. Watch this repo (**Watch › Custom › Releases**) to hear about new versions.
 
 ## Report a problem
 
-Open an [issue](https://github.com/alimahy/ADSBLCK/issues). Say your phone model and Android version (or browser), and what happened.
-On Android, attach the report from **Settings › Diagnostics › Share report**. It contains no site names.
+[Open an issue](https://github.com/alimahy/ADSBLCK/issues/new/choose) and pick the form that fits: **Something isn't working**, **A site or app broke**, or **Idea**.
+On Android, attach the report from **Settings › Problem reports › Share report**. It contains no site names.
 **Please don't paste `adb logcat` output.** It can contain the sites you visited.
+Security problems: please report them privately (see [SECURITY.md](SECURITY.md)).
+What changed in each version: [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence and credits
 

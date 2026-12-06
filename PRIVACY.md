@@ -9,7 +9,7 @@
 - **Where lookups go:** names that aren't blocked are sent to the DNS service you choose in Settings: AdGuard (unfiltered), Cloudflare or Google. They are encrypted (DoH) unless the network blocks that.
 - **Blocklists** are downloaded straight from each project's own site (GitHub, jsDelivr, oisd.nl and others). Those sites see a normal download request.
 - **Stored on the phone only:** counts of blocked ads and trackers, and the recent blocked list shown in Activity, with the app that asked. These never leave the phone.
-- **Diagnostics** record error types and counts, never site names or addresses. Nothing is sent unless you tap **Share report**, and then only to the place you choose.
+- **Problem reports** (Settings) record error types and counts, never site names or addresses. Nothing is sent unless you tap **Share report**, and then only to the place you choose.
 - **Account server row:** tapping it searches *your own Wi-Fi* for an ADSBLCK account server. It runs only when you tap it, stays on your local network, and isn't needed for blocking.
 - **Notifications** about dangerous sites are shown on your phone only.
 

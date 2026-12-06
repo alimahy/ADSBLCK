@@ -1,0 +1,36 @@
+name: A site or app broke, or an ad got through
+description: Something stopped working with ADSBLCK on, or an ad still shows.
+labels: [site]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Quick fix first:** in the app open **Activity**, find a line from that moment and tap **Allow**.
+        You only need to name the site or app if you are happy to share it publicly.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong?
+      options: [A site or app doesn't work, An ad still shows, A safe site was marked dangerous]
+    validations: { required: true }
+  - type: dropdown
+    id: product
+    attributes:
+      label: Which part?
+      options: [Android app, Chrome extension]
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes:
+      label: Which site or app?
+      placeholder: example.com / the Example app
+    validations: { required: true }
+  - type: dropdown
+    id: lists
+    attributes:
+      label: Blocklist setting (Android, Protect › Blocklists)
+      options: [Built-in, Light, Strong, Don't know]
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?

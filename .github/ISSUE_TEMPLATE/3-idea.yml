@@ -1,0 +1,10 @@
+name: Idea or feature request
+description: Something you'd like ADSBLCK to do.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like, and what problem would it solve for you?
+    validations: { required: true }
