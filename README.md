@@ -8,10 +8,16 @@ This is a public beta: free to download and use. The source code is not publishe
 | Android app | [ADSBLCK-0.9.0-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.0-beta/ADSBLCK-0.9.0-beta.apk) | Beta, Android 8.0 and newer |
 | Chrome extension | [ADSBLCK-extension-0.1.0-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.0-beta/ADSBLCK-extension-0.1.0-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
 
-<p>
-  <img src="docs/screenshots/1-home.png" width="240" alt="Home: protection on, ads and trackers blocked">
-  <img src="docs/screenshots/2-warning.png" width="240" alt="Red warning page for a fake PayPal address, with a button to the real PayPal">
-  <img src="docs/screenshots/4-protect.png" width="240" alt="Protection: choose Built-in, Light or Strong blocklists">
+<p align="center">
+  <a href="docs/media/adsblck-video.mp4"><img src="docs/media/adsblck-preview.gif" width="800" alt="ADSBLCK product film: one switch turns protection on, then the widget, the stats and the Chrome extension"></a>
+  <br><sub>▶ <a href="docs/media/adsblck-video.mp4">Watch the full video with sound</a> · the numbers in the video are examples</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/1-block.jpg" width="24%" alt="Stops ads before they load: the home screen with protection on">
+  <img src="docs/screenshots/2-scam.jpg" width="24%" alt="Spots fake bank addresses: red warning page and notification for a fake PayPal address">
+  <img src="docs/screenshots/3-trap.jpg" width="24%" alt="Protection that tests itself: the decoy trap card with Test the trap">
+  <img src="docs/screenshots/4-control.jpg" width="24%" alt="Light, Strong or your own rules: the blocklist settings">
 </p>
 
 ---
@@ -49,8 +55,6 @@ ADSBLCK has **one check at the door and a second check at every way out**:
 **What it is not:** the trap doesn't find *new* dangerous sites by itself. That's the job of the lists and the address check. The trap makes sure that once something is marked dangerous, *no path* lets it through. It also can't see apps that skip ADSBLCK entirely (see Known limits).
 
 **Is it unique?** We searched and haven't found another phone ad blocker that does this. DNS services such as Cloudflare offer test addresses that *you* can look up to check filtering. As far as we know, none tests every way out automatically with a random decoy at each start. If you know one that does, please open an issue and we'll correct this.
-
-<p><img src="docs/screenshots/3-notification.png" width="480" alt="Notification: Blocked: Fake PayPal address, with Why? and Allow"></p>
 
 ## What the Android app does
 
