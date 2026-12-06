@@ -5,8 +5,8 @@ This is a public beta: free to download and use. The source code is not publishe
 
 | | Download | Status |
 |---|---|---|
-| Android app | [ADSBLCK-0.9.0-beta.apk](https://github.com/alimahy/ADSBLCK/releases/latest) | Beta, Android 8.0 and newer |
-| Chrome extension | [ADSBLCK-extension-0.1.0-beta.zip](https://github.com/alimahy/ADSBLCK/releases/latest) | Beta, Chrome 120 and newer (Edge and Brave also work) |
+| Android app | [ADSBLCK-0.9.0-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.0-beta/ADSBLCK-0.9.0-beta.apk) | Beta, Android 8.0 and newer |
+| Chrome extension | [ADSBLCK-extension-0.1.0-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.0-beta/ADSBLCK-extension-0.1.0-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
 
 ---
 
@@ -71,7 +71,7 @@ ADSBLCK has **one check at the door and a second check at every way out**:
 ## Install
 
 ### Android
-1. Download `ADSBLCK-0.9.0-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/latest).
+1. Download `ADSBLCK-0.9.0-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.0-beta).
 2. Open it. Android will ask to allow installs from your browser or file manager. Allow it for this install.
    Play Protect may say the app is unknown, because it isn't on Google Play. Choose **Install anyway**.
 3. Open ADSBLCK, tap the switch and accept the VPN request.
