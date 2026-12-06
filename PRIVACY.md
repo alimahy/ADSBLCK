@@ -1,0 +1,24 @@
+# ADSBLCK privacy (beta)
+
+**Short version:** ADSBLCK runs on your device. Nothing about your browsing is sent to us.
+
+## Android app
+
+- **What it looks at:** only the *names* of sites that apps ask for (for example `ads.example.com`). It never sees page content, passwords, messages or downloads.
+  Browser filtering is a test feature and off by default. With it on, pages in browsers are checked on the phone itself, and nothing is sent anywhere.
+- **Where lookups go:** names that aren't blocked are sent to the DNS service you choose in Settings: AdGuard (unfiltered), Cloudflare or Google. They are encrypted (DoH) unless the network blocks that.
+- **Blocklists** are downloaded straight from each project's own site (GitHub, jsDelivr, oisd.nl and others). Those sites see a normal download request.
+- **Stored on the phone only:** counts of blocked ads and trackers, and the recent blocked list shown in Activity, with the app that asked. These never leave the phone.
+- **Diagnostics** record error types and counts, never site names or addresses. Nothing is sent unless you tap **Share report**, and then only to the place you choose.
+- **Account server row:** tapping it searches *your own Wi-Fi* for an ADSBLCK account server. It runs only when you tap it, stays on your local network, and isn't needed for blocking.
+- **Notifications** about dangerous sites are shown on your phone only.
+
+## Chrome extension
+
+- Blocking runs inside Chrome using its built-in blocking rules.
+- **The Health log** keeps platform names, which layer missed, rule version, counts and code names (like JSON field names). It never keeps URLs, page titles, video IDs, post text or user names.
+- **Rule updates and repair reports are switched off** in this beta. The extension makes no connection to any ADSBLCK server.
+
+## Contact
+
+Questions: open an issue at https://github.com/alimahy/ADSBLCK/issues
