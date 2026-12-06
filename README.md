@@ -60,7 +60,7 @@ ADSBLCK has **one check at the door and a second check at every way out**:
 - **Blocks ads and trackers** in all apps, using open-source blocklists you choose: built-in (works offline), Light or Strong. The lists update weekly.
 - **Dangerous sites:** phishing, scam and malware lists, plus the on-phone fake-address check. You get a notification with the reason, or a red warning page in browsers with **Go to the real site** (the real address comes from ADSBLCK's own list, never from the suspicious site).
 - **Decoy trap** with a self-test at every start and a **Test the trap** button.
-- **Encrypted DNS (DoH)** to your choice of three well-known DNS services. It switches to plain DNS by itself if a network blocks encryption.
+- **Encrypted DNS (DoH)** to [AdGuard DNS, Cloudflare or Google Public DNS](#dns-servers-you-can-choose). It switches to plain DNS by itself if a network blocks encryption.
 - **Stays fast when a DNS server is slow:** answers are cached, and a backup server from another company is asked if the main one doesn't answer within 0.3 seconds.
 - **Per-app control:** see which app tried to load the most trackers. Block an app's internet on Wi-Fi, mobile data or both. Hold new apps until you allow them. Skip apps that misbehave.
 - **Your own rules:** always allow or always block a site, including its sub-sites.
@@ -69,6 +69,28 @@ ADSBLCK has **one check at the door and a second check at every way out**:
 - **Quick Settings tile, home screen widget, and Problem reports** that never record which sites you visit.
 
 **No root needed.** ADSBLCK uses Android's VPN feature only to see site-name lookups on your phone. Your traffic doesn't go to a remote server, and your location and speed don't change.
+
+## DNS servers you can choose
+
+Sites that aren't blocked still need their address looked up. ADSBLCK sends those lookups to one of three well-known public DNS services. You pick it in **Settings**, and the lookups are **encrypted** (DNS over HTTPS) so your Wi-Fi or mobile provider can't read them.
+
+<p>
+  <img alt="AdGuard DNS" src="https://img.shields.io/badge/AdGuard_DNS-default-68BC71?style=for-the-badge&logo=adguard&logoColor=white">
+  <img alt="Cloudflare 1.1.1.1" src="https://img.shields.io/badge/Cloudflare-1.1.1.1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white">
+  <img alt="Google Public DNS" src="https://img.shields.io/badge/Google_Public_DNS-8.8.8.8-4285F4?style=for-the-badge&logo=google&logoColor=white">
+</p>
+
+| Service | Plain address | Encrypted address (DoH) | Notes |
+|---|---|---|---|
+| **AdGuard DNS** (unfiltered) | `94.140.14.140` | `unfiltered.adguard-dns.com` | The default. ADSBLCK does the blocking itself, so the unfiltered service is used |
+| **Cloudflare** | `1.1.1.1` | `cloudflare-dns.com` | |
+| **Google Public DNS** | `8.8.8.8` | `dns.google` | |
+
+- **A backup from another company:** if your chosen service stops answering, ADSBLCK asks a second service run by a different company, so one outage can't stop your internet.
+- **Works on IPv6-only mobile networks:** each service is also reached over IPv6.
+- **If a network blocks encryption** (some hotel or work Wi-Fi), ADSBLCK uses plain lookups for a minute, then tries encryption again by itself.
+
+ADSBLCK isn't made by or connected to these companies. Their names and logos belong to their owners.
 
 ## What the Chrome extension does
 
