@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.0 beta, Chrome v0.1.0 beta, no root, free"></p>
+
 # ADSBLCK (beta)
 
 **Free ad, tracker and scam blocking for Android (no root) and Chrome.**
