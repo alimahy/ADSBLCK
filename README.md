@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.0 beta, Chrome v0.1.0 beta, no root, free"></p>
+<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.1 beta, Chrome v0.1.0 beta, no root, free"></p>
 
 # ADSBLCK (beta)
 
@@ -7,8 +7,8 @@ This is a public beta: free to download and use. The source code is not publishe
 
 | | Download | Status |
 |---|---|---|
-| Android app | [ADSBLCK-0.9.0-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.0-beta/ADSBLCK-0.9.0-beta.apk) | Beta, Android 8.0 and newer |
-| Chrome extension | [ADSBLCK-extension-0.1.0-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.0-beta/ADSBLCK-extension-0.1.0-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
+| Android app | [ADSBLCK-0.9.1-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.1-beta/ADSBLCK-0.9.1-beta.apk) | Beta, Android 8.0 and newer |
+| Chrome extension | [ADSBLCK-extension-0.1.0-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.1-beta/ADSBLCK-extension-0.1.0-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
 
 <p align="center">
   <a href="docs/media/adsblck-video.mp4"><img src="docs/media/adsblck-preview.gif" width="800" alt="ADSBLCK product film: one switch turns protection on, then the widget, the stats and the Chrome extension"></a>
@@ -104,7 +104,7 @@ ADSBLCK isn't made by or connected to these companies. Their names and logos bel
 ## Install
 
 ### Android
-1. Download `ADSBLCK-0.9.0-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.0-beta).
+1. Download `ADSBLCK-0.9.1-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.1-beta).
 2. Open it. Android will ask to allow installs from your browser or file manager. Allow it for this install.
    Play Protect may say the app is unknown, because it isn't on Google Play. Choose **Install anyway**.
 3. Open ADSBLCK, tap the switch and accept the VPN request.
@@ -126,7 +126,7 @@ The extension isn't in the Chrome Web Store yet, so it doesn't update by itself.
 - **Video ads inside the YouTube and Instagram apps** come from the same servers as the videos. No DNS-based blocker can remove them without breaking the video. In Chrome, the extension handles YouTube.
 - **One VPN at a time:** Android allows only one, so starting another VPN turns ADSBLCK off.
 - **Apps that skip the phone's DNS** (their own encrypted DNS, or fixed addresses) can get past any DNS blocker, including ADSBLCK and its trap. Per-app blocking works on lookups, so it's for apps you don't trust, not a hard lock.
-- **Browser filter in 0.9.0:** when it's on and its certificate is installed, browser connections (bank websites included) are opened and passed on unchanged. Leave it off unless you're testing; the next beta no longer opens normal pages at all.
+- **Still on 0.9.0?** Please update to 0.9.1: in 0.9.0 another app could switch protection off ([details](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.1-beta)).
 - **Private DNS** set to a provider name sends lookups around ADSBLCK. The app warns you when this happens.
 - **Strong blocklists** may break a site now and then. Tap **Allow** on the matching line in Activity.
 - This is a **beta**. Expect rough edges, and please report them.

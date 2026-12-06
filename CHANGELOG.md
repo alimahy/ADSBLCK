@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.1 beta (Android): 7 December 2026
+
+Security update. [Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.1-beta)
+
+- **Fixed:** other apps could switch protection off by sending the widget's on/off message. The widget now uses a private receiver.
+- **Changed:** the browser filter no longer opens normal browser pages (it only shows the red warning page for dangerous sites).
+- **Fixed:** blocklist downloads are capped at 64 MB, and the old list stays in use until the new one has fully arrived.
+- **Fixed:** the home screen date now changes at midnight while the app stays open.
+
 ## 0.9.0 beta (Android) · 0.1.0 beta (Chrome): 7 December 2026
 
 First public beta. [Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.0-beta)
