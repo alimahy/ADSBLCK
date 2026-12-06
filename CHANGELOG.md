@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.2 beta (Android) · 0.1.1 beta (Chrome): 7 December 2026
+
+[Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.2-beta)
+
+**Android**
+- **New: Encrypted only** (Settings, off by default). Lookups are never sent unencrypted; on networks that block encryption, sites wait instead.
+
+**Chrome**
+- **Fixed:** a sponsored post whose "Sponsored" or "Promoted" label appeared a moment after the post could be missed. Posts are now re-checked for 10 seconds.
+- **Changed:** the popup says "No problems seen" instead of "Working fully", because a quiet log can't prove that no ad got through.
+
 ## 0.9.1 beta (Android): 7 December 2026
 
 Security update. [Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.1-beta)

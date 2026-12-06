@@ -11,6 +11,8 @@
 - **Stored on the phone only:** counts of blocked ads and trackers, and the recent blocked list shown in Activity, with the app that asked. These never leave the phone.
 - **Problem reports** (Settings) record error types and counts, never site names or addresses. Nothing is sent unless you tap **Share report**, and then only to the place you choose.
 - **Account server row:** tapping it searches *your own Wi-Fi* for an ADSBLCK account server. It runs only when you tap it, stays on your local network, and isn't needed for blocking.
+- **Encrypted only** (Settings, off by default): lookups are never sent unencrypted. On a network that blocks encryption, sites won't load until it works again.
+- **Your installed apps:** ADSBLCK reads the list of installed apps (Android's "query all packages" permission) only to show which app asked for each site and to let you block or skip an app. The list stays on the phone.
 - **Notifications** about dangerous sites are shown on your phone only.
 
 ## Chrome extension

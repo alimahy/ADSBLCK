@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.1 beta, Chrome v0.1.0 beta, no root, free"></p>
+<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.2 beta, Chrome v0.1.1 beta, no root, free"></p>
 
 # ADSBLCK (beta)
 
@@ -7,8 +7,8 @@ This is a public beta: free to download and use. The source code is not publishe
 
 | | Download | Status |
 |---|---|---|
-| Android app | [ADSBLCK-0.9.1-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.1-beta/ADSBLCK-0.9.1-beta.apk) | Beta, Android 8.0 and newer |
-| Chrome extension | [ADSBLCK-extension-0.1.0-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.1-beta/ADSBLCK-extension-0.1.0-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
+| Android app | [ADSBLCK-0.9.2-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.2-beta/ADSBLCK-0.9.2-beta.apk) | Beta, Android 8.0 and newer |
+| Chrome extension | [ADSBLCK-extension-0.1.1-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.2-beta/ADSBLCK-extension-0.1.1-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
 
 <p align="center">
   <a href="docs/media/adsblck-video.mp4"><img src="docs/media/adsblck-preview.gif" width="800" alt="ADSBLCK product film: one switch turns protection on, then the widget, the stats and the Chrome extension"></a>
@@ -60,7 +60,7 @@ ADSBLCK has **one check at the door and a second check at each of its exits**:
 - **Blocks ads and trackers** in all apps, using open-source blocklists you choose: built-in (works offline), Light or Strong. The lists update weekly.
 - **Dangerous sites:** phishing, scam and malware lists, plus the on-phone fake-address check. You get a notification with the reason, or a red warning page in browsers with **Go to the real site** (the real address comes from ADSBLCK's own list, never from the suspicious site).
 - **Decoy trap** with a self-test at every start and a **Test the trap** button.
-- **Encrypted DNS (DoH)** to [AdGuard DNS, Cloudflare or Google Public DNS](#dns-servers-you-can-choose). If a network blocks encryption it switches to plain DNS for a minute at a time, so the internet keeps working. During that time the network can see which sites are looked up.
+- **Encrypted DNS (DoH)** to [AdGuard DNS, Cloudflare or Google Public DNS](#dns-servers-you-can-choose). If a network blocks encryption it switches to plain DNS for a minute at a time, so the internet keeps working. During that time the network can see which sites are looked up. Turn on **Encrypted only** in Settings to never use plain DNS (sites then won't load on such networks).
 - **Stays fast when a DNS server is slow:** answers are cached, and a backup server from another company is asked if the main one doesn't answer within 0.3 seconds.
 - **Per-app control:** see which app tried to load the most trackers. Block an app's lookups on Wi-Fi, mobile data or both, which cuts off almost every app (see Known limits for the exceptions). Hold new apps until you allow them. Skip apps that misbehave.
 - **Your own rules:** always allow or always block a site, including its sub-sites.
@@ -104,7 +104,7 @@ ADSBLCK isn't made by or connected to these companies. Their names and logos bel
 ## Install
 
 ### Android
-1. Download `ADSBLCK-0.9.1-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.1-beta).
+1. Download `ADSBLCK-0.9.2-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.2-beta).
 2. Open it. Android will ask to allow installs from your browser or file manager. Allow it for this install.
    Play Protect may say the app is unknown, because it isn't on Google Play. Choose **Install anyway**.
 3. Open ADSBLCK, tap the switch and accept the VPN request.
@@ -114,7 +114,7 @@ Check the file you downloaded. Its SHA-256 is listed on the release page, and th
 `SHA-256 0a:1f:94:d0:da:18:52:7c:26:a6:7f:40:bd:48:43:a0:ba:6f:36:8c:f1:a5:4f:1c:da:58:bf:38:1d:3a:a3:b5`
 
 ### Chrome, Edge, Brave
-1. Download `ADSBLCK-extension-0.1.0-beta.zip` and unzip it somewhere it will stay.
+1. Download `ADSBLCK-extension-0.1.1-beta.zip` and unzip it somewhere it will stay.
 2. Open `chrome://extensions` (Edge: `edge://extensions`, Brave: `brave://extensions`).
 3. Turn on **Developer mode** and click **Load unpacked**. Pick the `ADSBLCK-extension` folder.
 4. Pin ADSBLCK from the puzzle-piece menu.
@@ -126,7 +126,7 @@ The extension isn't in the Chrome Web Store yet, so it doesn't update by itself.
 - **Video ads inside the YouTube and Instagram apps** come from the same servers as the videos. No DNS-based blocker can remove them without breaking the video. In Chrome, the extension handles YouTube.
 - **One VPN at a time:** Android allows only one, so starting another VPN turns ADSBLCK off.
 - **Apps that skip the phone's DNS** (their own encrypted DNS, or fixed addresses) can get past any DNS blocker, including ADSBLCK and its trap. Per-app blocking works on lookups, so it's for apps you don't trust, not a hard lock.
-- **Still on 0.9.0?** Please update to 0.9.1: in 0.9.0 another app could switch protection off ([details](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.1-beta)).
+- **Still on 0.9.0?** Please update to the latest beta: in 0.9.0 another app could switch protection off ([details](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.1-beta)).
 - **Private DNS** set to a provider name sends lookups around ADSBLCK. The app warns you when this happens.
 - **Strong blocklists** may break a site now and then. Tap **Allow** on the matching line in Activity.
 - This is a **beta**. Expect rough edges, and please report them.
