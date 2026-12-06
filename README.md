@@ -24,23 +24,20 @@ This is a public beta: free to download and use. The source code is not publishe
 
 ---
 
-## Why ADSBLCK exists: the gap in today's blockers
+## The problem, and how ADSBLCK solves it
 
-Ad blockers for Android that don't need root work in one of three ways. Each has a weak spot:
+Most ad blockers that don't need root work by checking the *names* of sites your apps try to reach. That is light and fast, so ADSBLCK works the same way. But this kind of blocker usually leaves gaps. Here is each gap and what ADSBLCK does about it:
 
-| Kind | Weak spot |
+| The problem with most blockers | How ADSBLCK solves it |
 |---|---|
-| **DNS blockers** (look at site names only) | Light and fast. But a blocked site is just a silent "no". You rarely learn *why* something was blocked, or that a link was a fake copy of your bank |
-| **Full firewalls** (send all your traffic through the phone's VPN) | Powerful, but every byte goes through the app. That costs battery, and on some phones it can make the connection hang |
-| **Traffic openers** (read encrypted web traffic) | Remove more ads, but they need a certificate and ask you to trust them with your encrypted traffic |
-
-ADSBLCK stays in the light first group, so it handles only site-name lookups and costs almost no battery. It adds what that group usually lacks:
-
-- **It tells you why.** Every dangerous site it stops comes with a notification in plain words: *"Fake PayPal address: the address starts with paypal.com, but it really belongs to secure-login.xyz."* You also get **Allow** if you trust it.
-- **It spots fake addresses itself, not only known ones from lists.** Fake brand prefixes (`paypal.com.secure-login.xyz`), a brand name plus a bait word (`paypal-account-verify.com`), swapped look-alike characters (`paypa1-login.com`, `rn` for `m`) and letters from other alphabets are caught by an address check on the phone, even before any list knows the site.
-- **It knows which app asked.** It shows which app asked for each blocked site, and the firewall works per app on Wi-Fi or mobile data. It does this inside the DNS path, so it costs no extra battery.
-- **The decoy trap** (below): ADSBLCK checks its own protection.
-- **It is private by design.** Lookups are encrypted (DoH). Problem reports never record site names. Nothing about your browsing is sent to us.
+| **They block in silence.** A site just doesn't load, and you never learn why. | **It tells you why, in plain words.** *"Fake PayPal address: the address starts with paypal.com, but it really belongs to secure-login.xyz."* Every warning has **Allow** if you trust the site, and **Why?** opens a red page with **Go to the real PayPal**. |
+| **Scam lists only know sites that were already reported.** A brand-new fake bank address gets through. | **It spots fake addresses on its own**, before any list knows them: fake brand prefixes (`paypal.com.secure-login.xyz`), a brand plus a bait word (`paypal-account-verify.com`), look-alike characters (`paypa1-login.com`, `rn` for `m`) and letters from other alphabets. |
+| **No way to know if protection really works.** A bug or a side path can let things through, and nobody notices. | **The decoy trap.** Every time protection starts, a random decoy is pushed through every way out of the phone and must be caught. If it isn't, you're told. [How it works ↓](#the-decoy-trap) |
+| **You can't see which app is doing it**, or stop just one app. | **It shows which app asked** for every blocked site, and the firewall blocks an app on Wi-Fi, mobile data or both. New apps can be held until you allow them. |
+| **Firewalls send *all* your traffic through the app**, which costs battery and can make the connection hang. | **ADSBLCK only handles site-name lookups.** Its firewall works by refusing an app's lookups, so it costs no extra battery and your downloads never pass through it. |
+| **Blockers that read encrypted traffic** ask you to trust them with everything, including your banking. | **Reading pages is optional** (off by default), **for browsers only**, with a certificate made on your own phone. Banking and other apps are never touched. |
+| **Many blockers send lookups unencrypted**, so your Wi-Fi or mobile provider can see every site you visit. | **Encrypted DNS (DoH)** is on by default. If a network blocks it or a server is slow, ADSBLCK switches by itself so the internet keeps working. |
+| **Cloud blocking services see every site you visit**, because the blocking happens on their servers. | **Blocking happens on your phone.** Nothing about your browsing is sent to us, and problem reports record error types and counts, never site names. |
 
 ## The decoy trap
 
