@@ -9,7 +9,7 @@ First public beta. [Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0
 - Fake-address check with plain-words reasons, **Allow**, and a red warning page with **Go to the real site**
 - Decoy trap: a self-test at every start, plus **Test the trap**
 - Encrypted DNS, your choice of three DNS services, with automatic fallback
-- Per-app activity, a per-app firewall (Wi-Fi / mobile data) and a hold for new apps
+- Per-app activity, per-app blocking of lookups (Wi-Fi / mobile data) and a hold for new apps
 - Browser filtering (test feature, off by default)
 - Quick Settings tile, widget and private Problem reports
 

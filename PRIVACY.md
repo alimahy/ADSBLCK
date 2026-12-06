@@ -5,7 +5,7 @@
 ## Android app
 
 - **What it looks at:** only the *names* of sites that apps ask for (for example `ads.example.com`). It never sees page content, passwords, messages or downloads.
-  Browser filtering is a test feature and off by default. With it on, pages in browsers are checked on the phone itself, and nothing is sent anywhere.
+  Browser filtering is a test feature and off by default. With it on, browser connections are handled on the phone itself and nothing is sent anywhere. It does not filter or store page content.
 - **Where lookups go:** names that aren't blocked are sent to the DNS service you choose in Settings: AdGuard (unfiltered), Cloudflare or Google. They are encrypted (DoH) unless the network blocks that.
 - **Blocklists** are downloaded straight from each project's own site (GitHub, jsDelivr, oisd.nl and others). Those sites see a normal download request.
 - **Stored on the phone only:** counts of blocked ads and trackers, and the recent blocked list shown in Activity, with the app that asked. These never leave the phone.
