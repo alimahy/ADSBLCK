@@ -111,7 +111,7 @@ ADSBLCK isn't made by or connected to these companies. Their names and logos bel
 4. If it says *"Ads aren't being blocked"*: go to Android **Settings › Private DNS** and set it to **Automatic** or **Off**.
 
 Check the file you downloaded. Its SHA-256 is listed on the release page, and the signing certificate is:
-`SHA-256 0a:1f:94:d0:da:18:52:7c:26:a6:7f:40:bd:48:43:a0:ba:6f:36:8c:f1:a5:4f:1c:da:58:bf:38:1d:3a:a3:b5`
+`SHA-256 0a:1f:94:d0:da:18:52:7c:26:a6:7d:40:bd:48:43:a0:ba:6f:36:8c:f1:a5:4f:1c:da:58:bf:38:1d:3a:a3:b5`
 
 ### Chrome, Edge, Brave
 1. Download `ADSBLCK-extension-0.1.1-beta.zip` and unzip it somewhere it will stay.
