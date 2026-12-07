@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.9.3 beta (Android): 7 December 2026
+
+[Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.3-beta)
+
+**Android**
+- **New: the app updates itself from GitHub** (Settings › App updates). Once a day it asks GitHub whether a newer version is out and tells you. Nothing installs until you tap **Update**. Before installing, it checks that the download matches the file on GitHub and is signed with the same key as your app. You can turn the daily check off.
+- **New: "Your network" on Home.** Shows which network the phone is on, whether the internet works on it, and which features work there (ad blocking, encrypted lookups, dangerous-site protection). When sites stop loading it says why: the network dropped, it needs a sign-in, Android's battery or data saving is holding ADSBLCK back, or the DNS servers aren't answering. It also points out when encrypted lookups are switched off, with a one-tap fix.
+- **New: automatic network check.** Each time the phone joins a network (also from one Wi-Fi to another) while protection is on, ADSBLCK tests what works there. You get a notification only when the new network has a problem you can't see: it needs a sign-in, it blocks encrypted lookups, its DNS doesn't answer, or Android is holding ADSBLCK back. Switch it off under Android's notification settings ("Network problems").
+- **New: Find the fastest DNS** (Settings › DNS resolver). Times AdGuard, Cloudflare and Google on the network you're on, encrypted and normal, and offers the quickest. It only runs when you tap it and never switches by itself.
+- **Better problem reports:** they now record network changes (by type only, never the network's name) and the system's error codes, so a report can tell a Wi-Fi drop from a server problem.
+- **New: "Buy me a coffee"** at the top of the Help page: a link to tip the developer with InstaPay (Egyptian bank accounts). ADSBLCK stays free, with no ads and no account.
+- **New permission:** "install unknown apps", used only for ADSBLCK's own updates. Android asks you to allow it the first time you update.
+- **Added:** why ADSBLCK isn't on Google Play (Help).
+
 ## 0.9.2 beta (Android) · 0.1.1 beta (Chrome): 7 December 2026
 
 [Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.2-beta)

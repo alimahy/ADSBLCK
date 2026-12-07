@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.2 beta, Chrome v0.1.1 beta, no root, free"></p>
+<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.3 beta, Chrome v0.1.1 beta, no root, free"></p>
 
 # ADSBLCK (beta)
 
@@ -7,8 +7,8 @@ This is a public beta: free to download and use. The source code is not publishe
 
 | | Download | Status |
 |---|---|---|
-| Android app | [ADSBLCK-0.9.2-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.2-beta/ADSBLCK-0.9.2-beta.apk) | Beta, Android 8.0 and newer |
-| Chrome extension | [ADSBLCK-extension-0.1.1-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.2-beta/ADSBLCK-extension-0.1.1-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
+| Android app | [ADSBLCK-0.9.3-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.3-beta/ADSBLCK-0.9.3-beta.apk) | Beta, Android 8.0 and newer |
+| Chrome extension | [ADSBLCK-extension-0.1.1-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.3-beta/ADSBLCK-extension-0.1.1-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
 
 <p align="center">
   <a href="docs/media/adsblck-video.mp4"><img src="docs/media/adsblck-preview.gif" width="800" alt="ADSBLCK product film: one switch turns protection on, then the widget, the stats and the Chrome extension"></a>
@@ -104,7 +104,7 @@ ADSBLCK isn't made by or connected to these companies. Their names and logos bel
 ## Install
 
 ### Android
-1. Download `ADSBLCK-0.9.2-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.2-beta).
+1. Download `ADSBLCK-0.9.3-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.3-beta).
 2. Open it. Android will ask to allow installs from your browser or file manager. Allow it for this install.
    Play Protect may say the app is unknown, because it isn't on Google Play. Choose **Install anyway**.
 3. Open ADSBLCK, tap the switch and accept the VPN request.
@@ -147,7 +147,9 @@ See [PRIVACY.md](PRIVACY.md). In short: everything runs on your device, nothing 
 
 **Does it drain the battery?** Barely. It handles only site-name lookups, not your downloads, and it remembers answers.
 
-**How do I update?** Download the new APK from Releases and open it. It installs over the old one and keeps your settings. Watch this repo (**Watch › Custom › Releases**) to hear about new versions.
+**How do I update?** From 0.9.3 the app tells you when a new version is out: open **Settings › App updates**, tap **Update** and confirm when Android asks. The first time, Android also asks you to allow ADSBLCK to install its own updates. On 0.9.2 or older, download the new APK from Releases and open it once; it installs over the old one and keeps your settings.
+
+**Why isn't ADSBLCK on Google Play?** Google Play rejects apps like this one when they interfere with ads in other apps, because apps on the store earn money from ads. To be listed, ADSBLCK would have to drop the features that make it powerful, like blocking ads in every app. So the Android app lives here on GitHub and, from 0.9.3, updates itself from here.
 
 ## Report a problem
 
