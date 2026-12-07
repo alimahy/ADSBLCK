@@ -47,3 +47,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
+
+## Readex Pro font (project web page): SIL Open Font License 1.1
+
+The page at https://alimahy.github.io/ADSBLCK/ uses the Readex Pro font.
+Copyright 2018 The Readex Pro Project Authors (https://github.com/ThomasJockin/readexpro), with Reserved Font Name "RevReading Lexend".
+Licence text: [docs/fonts/ReadexPro-OFL.txt](docs/fonts/ReadexPro-OFL.txt)
