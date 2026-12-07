@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.3 beta, Chrome v0.1.1 beta, no root, free"></p>
+<p align="center"><img src="docs/media/banner.png" width="100%" alt="ADSBLCK beta: ad, tracker and scam blocking for Android and Chrome. Android v0.9.4 beta, Chrome v0.1.1 beta, no root, free"></p>
 
 # ADSBLCK (beta)
 
@@ -7,8 +7,8 @@ This is a public beta: free to download and use. The source code is not publishe
 
 | | Download | Status |
 |---|---|---|
-| Android app | [ADSBLCK-0.9.3-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.3-beta/ADSBLCK-0.9.3-beta.apk) | Beta, Android 8.0 and newer |
-| Chrome extension | [ADSBLCK-extension-0.1.1-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.3-beta/ADSBLCK-extension-0.1.1-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
+| Android app | [ADSBLCK-0.9.4-beta.apk](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.4-beta/ADSBLCK-0.9.4-beta.apk) | Beta, Android 8.0 and newer |
+| Chrome extension | [ADSBLCK-extension-0.1.1-beta.zip](https://github.com/alimahy/ADSBLCK/releases/download/v0.9.4-beta/ADSBLCK-extension-0.1.1-beta.zip) | Beta, Chrome 120 and newer (Edge and Brave also work) |
 
 <p align="center">
   <a href="docs/media/adsblck-video.mp4"><img src="docs/media/adsblck-preview.gif" width="800" alt="ADSBLCK product film: one switch turns protection on, then the widget, the stats and the Chrome extension"></a>
@@ -104,7 +104,7 @@ ADSBLCK isn't made by or connected to these companies. Their names and logos bel
 ## Install
 
 ### Android
-1. Download `ADSBLCK-0.9.3-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.3-beta).
+1. Download `ADSBLCK-0.9.4-beta.apk` from [Releases](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.4-beta).
 2. Open it. Android will ask to allow installs from your browser or file manager. Allow it for this install.
    Play Protect may say the app is unknown, because it isn't on Google Play. Choose **Install anyway**.
 3. Open ADSBLCK, tap the switch and accept the VPN request.

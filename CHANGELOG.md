@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.4 beta (Android): 7 December 2026
+
+[Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.4-beta)
+
+**Android**
+- **New: picks the fastest DNS by itself** (Settings › DNS resolver › "Pick the fastest automatically", on by default). Once on each network the phone joins while protection is on, ADSBLCK times AdGuard, Cloudflare and Google and switches when another one is clearly faster there (at least 40 ms and half again faster), or when yours doesn't answer. This means your lookups may go to any of the three companies. Choosing a service by hand turns it off, and so does the switch.
+- **New: welcome guide.** A new install opens with six short steps: what ADSBLCK does, how it works, turning it on, the permissions it asks for (notifications, running in the background, and installing apps, which is used **only to update ADSBLCK**), what it does by itself, and a request for a coffee. Help has a button to show it again.
+- **Changed:** problem reports now say whether the automatic pick is on and log each switch (service and network type only).
+
 ## 0.9.3 beta (Android): 7 December 2026
 
 [Download](https://github.com/alimahy/ADSBLCK/releases/tag/v0.9.3-beta)
